@@ -1,0 +1,146 @@
+{
+  "schema_version": 2,
+  "build": {
+    "status": "success",
+    "generated_utc": "2026-08-05T22:47:53.897309+00:00",
+    "repository": "durveshpathak1989/ESP32-FlightStack",
+    "source_branch": "Arch/V4",
+    "source_commit": "f227165cf7914e437ae9399fb907d01627cb2d33",
+    "workflow_run_id": "31053890194",
+    "workflow_run_number": "27",
+    "workflow_run_url": "https://github.com/durveshpathak1989/ESP32-FlightStack/actions/runs/31053890194"
+  },
+  "firmware_identity": {
+    "name": "RC_FlightController",
+    "version": "V6.1.0",
+    "source_branch": "Arch/V4",
+    "source_commit": "f227165cf791",
+    "build_id": "20260805T224547Z-Arch-V4-f227165cf791",
+    "build_time_iso": "2026-08-05T22:45:47Z"
+  },
+  "target": {
+    "board_name": "ESP32 Dev Module",
+    "fqbn": "esp32:esp32:esp32:UploadSpeed=921600,CPUFreq=240,FlashFreq=80,FlashMode=qio,FlashSize=4M,PartitionScheme=min_spiffs,DebugLevel=none,PSRAM=disabled,LoopCore=1,EventsCore=1,EraseFlash=none,JTAGAdapter=default,ZigbeeMode=default",
+    "arduino_cli_version": "1.5.1",
+    "esp32_core_version": "3.3.8",
+    "flash_size": "4M",
+    "flash_mode": "qio",
+    "flash_frequency_mhz": 80,
+    "cpu_frequency_mhz": 240,
+    "partition_scheme": "min_spiffs",
+    "psram": "disabled",
+    "loop_core": 1,
+    "events_core": 1
+  },
+  "variants": {
+    "release": {
+      "verbose_on": 0,
+      "resource_usage": {
+        "flash_used_bytes": 1148663,
+        "flash_used_percent": 58.0,
+        "flash_max_bytes": 1966080,
+        "flash_free_bytes": 817417,
+        "ram_global_bytes": 79412,
+        "ram_used_percent": 24.0,
+        "ram_remaining_bytes": 248268,
+        "ram_max_bytes": 327680
+      }
+    },
+    "debug": {
+      "verbose_on": 1,
+      "resource_usage": {
+        "flash_used_bytes": 1157371,
+        "flash_used_percent": 58.0,
+        "flash_max_bytes": 1966080,
+        "flash_free_bytes": 808709,
+        "ram_global_bytes": 79412,
+        "ram_used_percent": 24.0,
+        "ram_remaining_bytes": 248268,
+        "ram_max_bytes": 327680
+      }
+    }
+  },
+  "artifacts": [
+    {
+      "file": "RC_FlightController.ino.bin",
+      "variant": "release_mirror",
+      "size_bytes": 1148816,
+      "sha256": "16cb03851ebd77c5727212423dc7b8c1e7e3258ea2452e3242a436587de3def2",
+      "application_image": true,
+      "merged_flash_image": false
+    },
+    {
+      "file": "RC_FlightController.ino.merged.bin",
+      "variant": "release_mirror",
+      "size_bytes": 4194304,
+      "sha256": "b356b9d621cfc92b7b2e282373eb0956fc59b2d728b20d7eef39029e406c82bd",
+      "application_image": false,
+      "merged_flash_image": true
+    },
+    {
+      "file": "bin_debug/RC_FlightController.ino.bin",
+      "variant": "debug",
+      "size_bytes": 1157520,
+      "sha256": "88f80577a121e9262f45ca6fdd34129bdea4844a73e70dbea4946d78a2095b9f",
+      "application_image": true,
+      "merged_flash_image": false
+    },
+    {
+      "file": "bin_debug/RC_FlightController.ino.bootloader.bin",
+      "variant": "debug",
+      "size_bytes": 25024,
+      "sha256": "1191eb3d913873c709c2fa100f829f4b824971000c0b8831b33f05f98be3282a",
+      "application_image": false,
+      "merged_flash_image": false
+    },
+    {
+      "file": "bin_debug/RC_FlightController.ino.merged.bin",
+      "variant": "debug",
+      "size_bytes": 4194304,
+      "sha256": "8ed3c7555ae614f4b03baec4ec7ad6a596862d15145a43c68d09687f69382380",
+      "application_image": false,
+      "merged_flash_image": true
+    },
+    {
+      "file": "bin_debug/RC_FlightController.ino.partitions.bin",
+      "variant": "debug",
+      "size_bytes": 3072,
+      "sha256": "0a8b5720e7b77ff11f1462458c3a509dee79224e5279898f26d6a2e3ae0517b7",
+      "application_image": false,
+      "merged_flash_image": false
+    },
+    {
+      "file": "bin_release/RC_FlightController.ino.bin",
+      "variant": "release",
+      "size_bytes": 1148816,
+      "sha256": "16cb03851ebd77c5727212423dc7b8c1e7e3258ea2452e3242a436587de3def2",
+      "application_image": true,
+      "merged_flash_image": false
+    },
+    {
+      "file": "bin_release/RC_FlightController.ino.bootloader.bin",
+      "variant": "release",
+      "size_bytes": 25024,
+      "sha256": "1191eb3d913873c709c2fa100f829f4b824971000c0b8831b33f05f98be3282a",
+      "application_image": false,
+      "merged_flash_image": false
+    },
+    {
+      "file": "bin_release/RC_FlightController.ino.merged.bin",
+      "variant": "release",
+      "size_bytes": 4194304,
+      "sha256": "b356b9d621cfc92b7b2e282373eb0956fc59b2d728b20d7eef39029e406c82bd",
+      "application_image": false,
+      "merged_flash_image": true
+    },
+    {
+      "file": "bin_release/RC_FlightController.ino.partitions.bin",
+      "variant": "release",
+      "size_bytes": 3072,
+      "sha256": "0a8b5720e7b77ff11f1462458c3a509dee79224e5279898f26d6a2e3ae0517b7",
+      "application_image": false,
+      "merged_flash_image": false
+    }
+  ],
+  "total_published_binary_bytes": 16094256
+}
